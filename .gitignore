@@ -1,8 +1,39 @@
-# Không bao giờ commit secret hay file sinh ra lúc chạy
+# Sensitive credentials & auth
+auth.json
+auth.lock
 .env
 *.env
-access.json
-*.log
-*.pid
-*.tar.gz
-session.log
+config.yaml
+config.yaml.bak.*
+gateway_state.json
+channel_directory.json
+pairing/
+sessions/
+processes.json
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Cache & logs
+cache/
+audio_cache/
+image_cache/
+logs/
+memories/
+context_length_cache.yaml
+models_dev_cache.json
+ollama_cloud_models_cache.json
+provider_models_cache.json
+
+# Private Zalo data
+*.jsonl
+zalo_das_groups.json
+
+# Claude internals
+.claude/
+sandboxes/
+
+# OS
+.DS_Store
